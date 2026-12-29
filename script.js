@@ -4,13 +4,13 @@ let mascara = document.querySelector(".mascara-form");
 
 // Função para exibir o formulário
 function cliqueiNoBotao() {
-    formulario.style.left = "700px"; // Move o formulário para a direita
+    formulario.style.left = window.innerWidth <= 768 ? "20px" : "700px"; // Move o formulário para a direita
     mascara.style.visibility = "visible"; // Torna a máscara visível
 }
 
 // Função para esconder o formulário
 function sumirFormulario() {
-    formulario.style.left = "-320px"; // Move o formulário para fora da tela
+    formulario.style.left = "-110vw"; // Move o formulário para fora da tela
     mascara.style.visibility = "hidden"; // Esconde a máscara
 }
 
@@ -19,7 +19,7 @@ function enviarFormulario(event) {
     event.preventDefault(); // Impede o comportamento padrão de envio do formulário
 
     // Esconde o formulário antes de enviar
-    formulario.style.left = "-320px"; // Move o formulário para fora da tela
+    formulario.style.left = "-110vw"; // Move o formulário para fora da tela
     mascara.style.visibility = "hidden"; // Esconde a máscara
 
     // Dá um pequeno atraso (500ms) para garantir que o formulário desapareça antes de ser enviado
