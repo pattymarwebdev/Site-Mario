@@ -123,3 +123,5 @@ input,button,select,textarea{max-width:100%}
 }
 
 @media(max-width:768px){body{flex-direction:column!important;height:auto!important;min-height:100vh;justify-content:flex-start!important;padding:28px 20px!important;gap:20px}.caixa-principal{width:100%!important;max-width:560px!important}.logo-mario{width:min(78vw,300px)!important}.imagem-mario-luigi{height:auto!important;width:min(92vw,460px)!important}button{width:100%!important;max-width:320px}textarea{width:100%!important}.fale-conosco{width:min(92vw,340px)!important}}
+
+.fale-conosco{left:-110vw!important}.fale-conosco.ativo{left:20px!important}
