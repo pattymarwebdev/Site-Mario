@@ -4,7 +4,7 @@ let mascara = document.querySelector(".mascara-form");
 
 // Função para exibir o formulário
 function cliqueiNoBotao() {
-    formulario.style.left = window.innerWidth <= 768 ? "20px" : "700px"; // Move o formulário para a direita
+    formulario.style.left = window.innerWidth <= 768 ? "50%" : "700px"; formulario.style.visibility = "visible"; // Move o formulário para a direita
     mascara.style.visibility = "visible"; // Torna a máscara visível
 }
 
